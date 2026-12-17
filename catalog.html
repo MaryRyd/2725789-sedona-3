@@ -65,9 +65,8 @@
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M6 0L0 5.80006V12.0001H12V5.80006L6 0ZM11 11.0001H1V6.20005L6 1.4L11 6.20005V11.0001Z"
                       fill="white" />
-                    <path d="M4 10.0001H5V7.50005H7V10.0001H8V6.50005H4V10.0001Z" fill="white" />
+                    <path d="M4 10.0001H5V7.50005H7V10.0001H8V6.50005H4V10.0001Z" fill="currentColor" />
                   </svg>
-
                   <span class="visually-hidden">Главная</span>
                 </a>
               </li>
@@ -79,63 +78,74 @@
           <section class="catalog-products">
             <h2 class="visually-hidden">Фильтры для поиска гостиниц</h2>
             <form class="catalog-filter" action="https://echo.htmlacademy.ru" method="get">
-              <fieldset class="catalog-filter-group">
-                <legend class="catalog-filter-title">Инфраструктура:</legend>
-                <ul class="catalog-filter-list">
-                  <li class="catalog-filter-list-item">
-                    <label class="control">
-                      <input class="control-input" type="checkbox" name="pool" checked>
-                      Бассейн
-                    </label>
-                  </li>
-                  <li class="catalog-filter-list-item">
-                    <label class="control">
-                      <input class="control-input" type="checkbox" name="parking" checked>
-                      Парковка
-                    </label>
-                  </li>
-                  <li class="catalog-filter-list-item">
-                    <label class="control">
-                      <input class="control-input" type="checkbox" name="wifi">
-                      Wi-Fi
-                    </label>
-                  </li>
-                </ul>
-              </fieldset>
-              <fieldset class="catalog-filter-group">
-                <legend class="catalog-filter-title">Тип жилья:</legend>
-                <ul class="catalog-filter-list">
-                  <li class="catalog-filter-list-item">
-                    <label class="control">
-                      <input class="control-input" type="radio" name="accomodation" value="hotel" checked>
-                      Гостиница
-                    </label>
-                  </li>
-                  <li class="catalog-filter-list-item">
-                    <label class="control">
-                      <input class="control-input" type="radio" name="accomodation" value="motel">
-                      Мотель
-                    </label>
-                  </li>
-                  <li class="catalog-filter-list-item">
-                    <label class="control">
-                      <input class="control-input" type="radio" name="accomodation" value="apartments">
-                      Апартаменты
-                    </label>
-                  </li>
-                </ul>
-              </fieldset>
-              <div class="price-filter">
-                <label class="catalog-filter-title" for="filter-from">Стоимость, ₽:</label>
-                <div class="price-filter-forms">
-                  <input class="filter-from" type="number" placeholder="от" name="filter-from" id="filter-from">
-                  <input class="filter-to" type="number" placeholder="до" name="filter-to" id="filter-to">
+              <div class="catalog-filter-fieldsets">
+                <fieldset class="catalog-filter-group">
+                  <legend class="catalog-filter-title">Инфраструктура:</legend>
+                  <ul class="catalog-filter-list">
+                    <li class="catalog-filter-list-item checkbox control">
+                      <input class="control-input visually-hidden" type="checkbox" id="pool" name="pool" checked>
+                      <label class="checkbox-label control-label" for="pool">Бассейн</label>
+                    </li>
+                    <li class="catalog-filter-list-item checkbox control">
+                      <input class="control-input visually-hidden" type="checkbox" id="parking" name="parking" checked>
+                      <label class="checkbox-label control-label" for="parking">Парковка</label>
+                    </li>
+                    <li class="catalog-filter-list-item checkbox control">
+                      <input class="control-input visually-hidden" type="checkbox" id="wifi" name="wifi">
+                      <label class="checkbox-label control-label" for="wifi">Wi-Fi</label>
+                    </li>
+                  </ul>
+                </fieldset>
+                <fieldset class="catalog-filter-group">
+                  <legend class="catalog-filter-title">Тип жилья:</legend>
+                  <ul class="catalog-filter-list">
+                    <li class="catalog-filter-list-item checkbox control">
+                      <input class="control-input visually-hidden" type="radio" id="accomodation" name="accomodation"
+                        value="hotel" checked>
+                      <label class="checkbox-label control-label checkbox-label-radio"
+                        for="accomodation">Гостиница</label>
+                    </li>
+                    <li class="catalog-filter-list-item checkbox control">
+                      <input class="control-input visually-hidden" type="radio" id="accomodation_motel"
+                        name="accomodation" value="motel">
+                      <label class="checkbox-label control-label checkbox-label-radio"
+                        for="accomodation_motel">Мотель</label>
+                    </li>
+                    <li class="catalog-filter-list-item checkbox control">
+                      <input class="control-input visually-hidden" type="radio" id="accomodation_apart"
+                        name="accomodation" value="apartments">
+                      <label class="checkbox-label control-label checkbox-label-radio"
+                        for="accomodation_apart">Апартаменты</label>
+                    </li>
+                  </ul>
+                </fieldset>
+              </div>
+              <fieldset class="price-filter-container">
+                <div class="price-filter">
+                  <label class="catalog-filter-title" for="filter-from">Стоимость, ₽:</label>
+                  <div class="price-filter-forms">
+                    <input class="filter-from" type="number" placeholder="0" name="filter-from" id="filter-from">
+                    <input class="filter-to" type="number" placeholder="9000" name="filter-to" id="filter-to">
+                  </div>
+                  <div class="range">
+                    <div class="range-scale">
+                      <div class="range-bar" style="left: 0; width: 206px">
+                        <button class="range-toggle toggle-min">
+                          <span class="visually-hidden">Изменить минимальную цену</span>
+                        </button>
+                        <button class="range-toggle toggle-max">
+                          <span class="visually-hidden">Изменить максимальную цену</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div class="filter-buttons">
-                <button class="button button-submit" type="submit">Применить</button>
-                <button class="button button-reset" type="reset">Сбросить</button>
-              </div>
+                  <div class="filter-buttons">
+                    <button class="button button-submit" type="submit">Применить</button>
+                    <button class="button button-reset" type="reset">Сбросить</button>
+                  </div>
+
+              </fieldset>
             </form>
           </section>
         </section>
@@ -194,11 +204,12 @@
                 <a class="hotel-button hotel-card-link" href="#">Подробнее</a>
                 <button class="hotel-button button-not-selected" type="button">В избранное</button>
               </div>
-              <div class="stars four-stars">
-                <span class="visually-hidden">4 звезды из 5</span>
+              <div class="card-buttons">
+                <div class="stars four-stars">
+                  <span class="visually-hidden">4 звезды из 5</span>
+                </div>
                 <span class="rating">Рейтинг: 8,5</span>
               </div>
-
             </div>
           </li>
           <li class="hotels-list-item">
@@ -215,8 +226,10 @@
                 <a class="hotel-button hotel-card-link" href="#">Подробнее</a>
                 <button class="hotel-button button-selected" type="button">В избранном</button>
               </div>
-              <div class="stars four-stars">
-                <span class="visually-hidden">4 звезды из 5</span>
+              <div class="card-buttons">
+                <div class="stars four-stars">
+                  <span class="visually-hidden">4 звезды из 5</span>
+                </div>
                 <span class="rating">Рейтинг: 9,2</span>
               </div>
 
@@ -235,8 +248,10 @@
                 <a class="hotel-button hotel-card-link" href="#">Подробнее</a>
                 <button class="hotel-button button-not-selected" type="button">В избранное</button>
               </div>
-              <div class="stars three-stars">
-                <span class="visually-hidden">3 звезды из 5</span>
+              <div class="card-buttons">
+                <div class="stars three-stars">
+                  <span class="visually-hidden">3 звезды из 5</span>
+                </div>
                 <span class="rating">Рейтинг: 6,9</span>
               </div>
 
@@ -255,8 +270,10 @@
                 <a class="hotel-button hotel-card-link" href="#">Подробнее</a>
                 <button class="hotel-button button-not-selected" type="button">В избранное</button>
               </div>
-              <div class="stars two-stars">
-                <span class="visually-hidden">2 звезды из 5</span>
+              <div class="card-buttons">
+                <div class="stars two-stars">
+                  <span class="visually-hidden">2 звезды из 5</span>
+                </div>
                 <span class="rating">Рейтинг: 5,0</span>
               </div>
 
