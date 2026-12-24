@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Academy: Седона</title>
     <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="icon" type="image/png"  sizes="32x32" href="favicon.ico">
   </head>
 
   <body class="index-body">
@@ -190,7 +191,10 @@
                 </a>
               </li>
             </ul>
+            <div class="phone-container">
             <a class="phone" href="tel:+78128121212">+7 (812) 812-12-12</a>
+            </div>
+            <div class="academy-container">
             <a class="academy-link" href="https://htmlacademy.ru/">
               <svg width="115" height="33" viewBox="0 0 115 33" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M0 12.9V15.5H2.5V12.9H0Z" fill="currentColor" />
@@ -229,14 +233,19 @@
                   fill="currentColor" />
               </svg>
             </a>
+            </div>
           </section>
         </div>
       </footer>
     </div>
     <div class="modal-container modal-closed">
       <div class="modal">
-        <button class="modal-close-button">
+        <button class="modal-close-button" type="button">
           <span class="visually-hidden">Закрыть</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 1.29231L12.7077 0L7 5.70769L1.29231 0L0 1.29231L5.70769 7L0 12.7077L1.29231 14L7 8.29231L12.7077 14L14 12.7077L8.29231 7L14 1.29231Z" fill="currentColor"/>
+</svg>
+
         </button>
         <section class="modal-content">
           <h2 class="modal-title">Поиск гостиницы в Седоне</h2>
@@ -265,10 +274,12 @@
               <label class="modal-text" for="adults">Взрослые:</label>
               <span class="number-control">
                 <button class="number-control-button" type="button">
+                  <span class="visually-hidden">Увеличить количество</span>
                   <div class="number-control-container"></div>
                 </button>
               <input class="modal-field-count" type="number" placeholder="1" name="adults" id="adults" value="2" required>
               <button class="number-control-button" type="button">
+                <span class="visually-hidden">Уменьшить количество</span>
                 <div class="number-control-container number-control-button-plus"></div>
               </button>
               </span>
@@ -278,6 +289,7 @@
                 <label class="modal-text form-label-icon" for="children">Дети:
                   <span class="tooltip">
                   <button class="tooltip-toggle" type="button" aria-labelledby="tooltip-label-date">
+                    <span class="visually-hidden">Дополнительная информация о возрасте детей</span>
                     <svg class="tooltip-icon" width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="13" cy="13" r="13" fill="currentColor" />
                       <path d="M12 7H14V9H12V7ZM14 19H12V10H14V19Z" fill-rule="evenodd" clip-rule="evenodd"
@@ -295,10 +307,12 @@
               </span>
               <span class="number-control">
                 <button class="number-control-button" type="button">
+                  <span class="visually-hidden">Увеличить количество</span>
                   <div class="number-control-container"></div>
                 </button>
               <input class="modal-field-count" type="number" placeholder="0" name="children" id="children" value="2">
               <button class="number-control-button" type="button">
+                <span class="visually-hidden">Уменьшить количество</span>
                 <div class="number-control-container number-control-button-plus"></div>
               </button>
               </span>

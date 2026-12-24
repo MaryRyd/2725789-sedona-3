@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Седона - каталог гостиниц</title>
     <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="icon" type="image/png"  sizes="32x32" href="favicon.ico">
   </head>
 
   <body class="index-body">
@@ -132,10 +133,10 @@
                   <div class="range">
                     <div class="range-scale">
                       <div class="range-bar" style="left: 0; width: 206px">
-                        <button class="range-toggle toggle-min">
+                        <button class="range-toggle toggle-min" type="button">
                           <span class="visually-hidden">Изменить минимальную цену</span>
                         </button>
-                        <button class="range-toggle toggle-max">
+                        <button class="range-toggle toggle-max" type="button">
                           <span class="visually-hidden">Изменить максимальную цену</span>
                         </button>
                       </div>
@@ -153,11 +154,13 @@
         </section>
         <section class="filter-result-display">
           <h2 class="filter-results">Найдено гостиниц: 38</h2>
+          <div class="select-container">
           <select class="select-control">
             <option value="popular">Сначала дешевые</option>
             <option value="cheap">Сначала популярные</option>
             <option value="expensive">Сначала дорогие</option>
           </select>
+          </div>
           <div class="display-type">
             <a class="button button-light button-light-current" href="catalog.html?view=tile">
               <svg width="16" height="14" viewBox="0 0 16 14" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -283,7 +286,7 @@
           </li>
         </ul>
         <ul class="pagination">
-          <li class="pagination-item pagination-current">
+          <li class="pagination-item">
             <a class="pagination-link pagination-link-current" aria-current="page">1</a>
           </li>
           <li class="pagination-item">
